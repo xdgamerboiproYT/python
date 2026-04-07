@@ -1,0 +1,73 @@
+# Step 1
+
+Strings are sequences of characters used to store text data. As you might recall from previous lessons, you can create a string by enclosing text inside either single (`'`) or double (`"`) quotes. For example:
+
+Example Code
+
+```python
+greeting = 'Hello'
+print(greeting) # Output: Hello
+```
+
+Create a variable `first_name` which stores the string `John` and a variable `last_name` which stores the string `Doe`. Then print `first_name` and `last_name`.
+
+# Step 2
+
+In Python, you can combine strings using the `+` operator. This is called concatenation. Here is an example:
+
+Example Code
+
+```python
+greeting = 'Hello' + 'World'
+print(greeting) # Output: HelloWorld
+```
+
+Create a variable `full_name` by concatenating `first_name` and `last_name`. Then print `full_name`.
+
+# Step 3
+
+If you concatenate two strings like `'John' + 'Doe'`, the result is `'JohnDoe'` with no space. To fix this, you need to concatenate a string containing a space (`' '`) between them.
+
+Update your `full_name` variable so it concatenates `first_name`, a space, and `last_name`.
+
+
+# Step 4
+
+Next, create a variable `address` to store the employee's address. Assign it the string `123 Main Street`, and finally print `address`.
+
+# Step 5
+
+Now, your address seems incomplete. You also want to add the apartment number where the employee lives, so you should modify the variable.
+
+When you want to add content to the end of an existing string variable, you can use the **augmented assignment** operator ,`+=`. This is shorter than writing `var = var + 'new text'`. For example:
+
+Example Code
+
+```py
+greeting = 'Hello'
+greeting += ' World'
+print(greeting) # Hello World
+```
+
+Remember that strings are immutable, therefore this operation does not change the original string. Instead it creates a new string and reassigns it to the variable.
+
+Use the `+=` operator to add the string `, Apartment 4B` to your `address` variable.
+
+# Step 6
+
+The output in the terminal is getting crowded. Before you continue, it's time to clean it up.
+
+Remove all the `print()` statements from your code.
+
+# Step 7
+
+Now create a variable named `employee_age` and assign it the integer `28`.
+
+# Step 8
+
+Now, you want to create a string that displays the employee's age.
+
+Start by creating a variable `employee_info` and assign it the result of concatenating:
+
+- the `full_name` variable.
+- a string consisting of the characters `is` preceded and followed by a space.

@@ -1,0 +1,301 @@
+{
+  "main": {
+    "id": "95e370c21b28e670",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b443bae688dc37d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2b1abfb32ecc7615",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Python Basics/Intro to Python/What Is Python and What Are Some Common Uses in the Industry.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What Is Python and What Are Some Common Uses in the Industry"
+            }
+          },
+          {
+            "id": "df90355933a4965e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Python Basics/intro to strings/What Are Some Common String Methods.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "What Are Some Common String Methods"
+            }
+          },
+          {
+            "id": "960b5c2db74570d4",
+            "type": "leaf",
+            "state": {
+              "type": "mk-space",
+              "state": {
+                "path": "Python Basics"
+              },
+              "icon": "lucide-file",
+              "title": "Python Basics"
+            }
+          },
+          {
+            "id": "24fd4d8354993cf7",
+            "type": "leaf",
+            "state": {
+              "type": "mk-space",
+              "state": {
+                "path": "/"
+              },
+              "icon": "lucide-file",
+              "title": "pythoncertifvault"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "882c2165c72d1ec4",
+    "type": "split",
+    "children": [
+      {
+        "id": "383ebff62689ed50",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ddb5b250f7dc0b1f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "35ab880b156fde3e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d2b401bdb4c3f5ee",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "4c640b06f662b920",
+            "type": "leaf",
+            "state": {
+              "type": "VIEW_TYPE_LONGFORM_EXPLORER",
+              "state": {},
+              "icon": "longform",
+              "title": "Longform"
+            }
+          },
+          {
+            "id": "7aa3110e636d8c51",
+            "type": "leaf",
+            "state": {
+              "type": "mk-path-view",
+              "state": {},
+              "icon": "layout-grid",
+              "title": "Navigator"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2537ae736d84f77d",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8f2f6904645cc36",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "717ea840709c3b3f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "92bee9b8220f72e8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "1da32b8af4c2d159",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6e04a3661dc7c8df",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7c54aec8ed82b097",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "08c3a641976a91e4",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "75d55b2df627c2f3",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "omnisearch:Omnisearch": false,
+      "iconic:Open rulebook": false,
+      "obsidian-kanban:Create new board": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "7aa3110e636d8c51",
+  "lastOpenFiles": [
+    "Vault.md",
+    "Python Basics/Python Basics.md",
+    "Python Basics/Build an employee Profile Generator/STEPS.md",
+    "Python Basics/intro to strings/intro to strings.md",
+    "Python Basics/intro to strings/What Are Some Common String Methods.md",
+    "Python Basics/Build an employee Profile Generator/Build an employee Profile Generator.md",
+    "Python Basics/Build an employee Profile Generator",
+    "Python Basics/Intro to Python/What Is Python and What Are Some Common Uses in the Industry.md",
+    "Python Basics/intro to strings/What Is String Slicing and How Does It Work.md",
+    "Python Basics/Intro to Python/Intro to Python.md",
+    "Python Basics/building a report card printer/building a report card printer.md",
+    "Python Basics/understanding variable and data types/understanding variable and data types.md",
+    "Python Basics/Intro to Python/How Do You Install, Configure and Use Python in Your Local Environment.md",
+    "Python Basics/intro to strings/What Are String Concatenation and String Interpolation.md",
+    "Python Basics/understanding variable and data types/How Do You Declare Variables and What Are Naming Conventions to Name Variables.md",
+    "Python Basics/intro to strings/What Are Strings and What Is String Immutability.md",
+    "Python Basics/intro to strings",
+    "Python Basics/building a report card printer/STEPS.md",
+    "Python Basics/building a report card printer/main.py.md",
+    "Python Basics/building a report card printer/main.py",
+    "Python Basics/building a report card printer/STEP 1.md",
+    "Python Basics/understanding variable and data types/How Does the Print Function Work.md",
+    "Tags",
+    "Python Basics/understanding variable and data types/What Are Common Data Types in Python and How Do You Get the Type of a Variable.md",
+    "Python Basics/building a report card printer",
+    "Python Basics/building a report card printer",
+    "Python Basics/understanding variable and data types",
+    "Untitled Kanban.md",
+    "Python Basics/Intro to Python",
+    "Python Basics"
+  ]
+}
