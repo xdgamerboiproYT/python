@@ -51,12 +51,14 @@
             "id": "24fd4d8354993cf7",
             "type": "leaf",
             "state": {
-              "type": "mk-space",
+              "type": "markdown",
               "state": {
-                "path": "/"
+                "file": "Python Basics/understanding variable and data types/How Does the Print Function Work.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "pythoncertifvault"
+              "title": "How Does the Print Function Work"
             }
           }
         ],
@@ -124,7 +126,7 @@
             }
           },
           {
-            "id": "7aa3110e636d8c51",
+            "id": "4e3e53dbc97cdb33",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
@@ -154,6 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Python Basics/understanding variable and data types/How Does the Print Function Work.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -163,7 +166,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for How Does the Print Function Work"
             }
           },
           {
@@ -172,11 +175,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Python Basics/understanding variable and data types/How Does the Print Function Work.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from How Does the Print Function Work"
             }
           },
           {
@@ -214,12 +218,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Python Basics/understanding variable and data types/How Does the Print Function Work.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of How Does the Print Function Work"
             }
           },
           {
@@ -265,10 +270,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7aa3110e636d8c51",
+  "active": "24fd4d8354993cf7",
   "lastOpenFiles": [
-    "Vault.md",
     "Python Basics/Python Basics.md",
+    "Python Basics/understanding variable and data types/How Does the Print Function Work.md",
+    "Vault.md",
     "Python Basics/Build an employee Profile Generator/STEPS.md",
     "Python Basics/intro to strings/intro to strings.md",
     "Python Basics/intro to strings/What Are Some Common String Methods.md",
@@ -288,7 +294,6 @@
     "Python Basics/building a report card printer/main.py.md",
     "Python Basics/building a report card printer/main.py",
     "Python Basics/building a report card printer/STEP 1.md",
-    "Python Basics/understanding variable and data types/How Does the Print Function Work.md",
     "Tags",
     "Python Basics/understanding variable and data types/What Are Common Data Types in Python and How Do You Get the Type of a Variable.md",
     "Python Basics/building a report card printer",
